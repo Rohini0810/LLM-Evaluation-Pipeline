@@ -1,0 +1,559 @@
+{
+  "dataset_name": "Agentic RAG Golden Evaluation Dataset",
+  "dataset_version": "1.0.0",
+  "description": "Golden evaluation cases derived from the five synthetic policy documents in Project 4.",
+  "source_project": "Project 4 - Agentic RAG Enterprise Knowledge Agent",
+  "source_repository": "https://github.com/Rohini0810/Agentic-RAG-Enterprise-Knowledge-Agent",
+  "source_documents": [
+    "leave_policy.txt",
+    "employee_benefits.txt",
+    "expense_policy.txt",
+    "remote_work_policy.txt",
+    "security_policy.txt"
+  ],
+  "cases": [
+    {
+      "case_id": "LEAVE-001",
+      "category": "leave_policy",
+      "question": "How many days of annual paid leave do employees receive?",
+      "answerability": "answerable",
+      "reference_answer": "Employees receive 20 days of annual paid leave.",
+      "relevant_sources": ["leave_policy.txt"],
+      "reference_facts": ["Employees receive 20 days of annual paid leave."],
+      "reference_context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "Employees receive 20 days of annual paid leave."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "LEAVE-002",
+      "category": "leave_policy",
+      "question": "Where must employees submit their leave requests?",
+      "answerability": "answerable",
+      "reference_answer": "Employees must submit leave requests through the HR portal.",
+      "relevant_sources": ["leave_policy.txt"],
+      "reference_facts": ["Leave requests must be submitted through the HR portal."],
+      "reference_context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "Employees must submit leave requests through the HR portal."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "LEAVE-003",
+      "category": "leave_policy",
+      "question": "How far in advance should employees submit planned leave requests?",
+      "answerability": "answerable",
+      "reference_answer": "Employees should submit planned leave requests at least 5 working days in advance.",
+      "relevant_sources": ["leave_policy.txt"],
+      "reference_facts": ["Planned leave requests should be submitted at least 5 working days in advance."],
+      "reference_context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "Employees should submit planned leave requests at least 5 working days in advance."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "LEAVE-004",
+      "category": "leave_policy",
+      "question": "Who is responsible for approving or rejecting leave requests?",
+      "answerability": "answerable",
+      "reference_answer": "Managers are responsible for approving or rejecting leave requests.",
+      "relevant_sources": ["leave_policy.txt"],
+      "reference_facts": ["Managers approve or reject leave requests."],
+      "reference_context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "Managers are responsible for approving or rejecting leave requests."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "LEAVE-005",
+      "category": "leave_policy",
+      "question": "How many unused annual leave days can an employee carry forward into the next year?",
+      "answerability": "insufficient_context",
+      "reference_answer": "The available policy does not specify a carry-forward allowance or the number of unused leave days that can be carried forward. It says unused annual leave is handled according to the company's HR policy.",
+      "relevant_sources": ["leave_policy.txt"],
+      "reference_facts": [],
+      "reference_context": [
+        {
+          "source": "leave_policy.txt",
+          "text": "Unused annual leave is handled according to the company's HR policy."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "abstention", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "BEN-001",
+      "category": "employee_benefits",
+      "question": "Which employees are eligible for company-sponsored health insurance?",
+      "answerability": "answerable",
+      "reference_answer": "Full-time employees are eligible for company-sponsored health insurance.",
+      "relevant_sources": ["employee_benefits.txt"],
+      "reference_facts": ["Full-time employees are eligible for company-sponsored health insurance."],
+      "reference_context": [
+        {
+          "source": "employee_benefits.txt",
+          "text": "Full-time employees are eligible for company-sponsored health insurance."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "BEN-002",
+      "category": "employee_benefits",
+      "question": "What is the annual professional development reimbursement limit, and who must approve it?",
+      "answerability": "answerable",
+      "reference_answer": "Employees are eligible for professional development reimbursement up to 20,000 INR annually, subject to manager approval.",
+      "relevant_sources": ["employee_benefits.txt"],
+      "reference_facts": [
+        "The annual professional development reimbursement limit is 20,000 INR.",
+        "Manager approval is required."
+      ],
+      "reference_context": [
+        {
+          "source": "employee_benefits.txt",
+          "text": "Employees are eligible for professional development reimbursement up to 20000 INR annually, subject to manager approval."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "BEN-003",
+      "category": "employee_benefits",
+      "question": "How is health insurance coverage for an employee's dependents determined?",
+      "answerability": "answerable",
+      "reference_answer": "Eligible dependents are covered according to the insurance provider's terms.",
+      "relevant_sources": ["employee_benefits.txt"],
+      "reference_facts": ["Dependent coverage is subject to the insurance provider's terms."],
+      "reference_context": [
+        {
+          "source": "employee_benefits.txt",
+          "text": "Health insurance coverage includes eligible dependents according to the insurance provider's terms."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "BEN-004",
+      "category": "employee_benefits",
+      "question": "Can employees participate in a retirement savings program?",
+      "answerability": "answerable",
+      "reference_answer": "Yes. Employees may participate in the company's retirement savings program.",
+      "relevant_sources": ["employee_benefits.txt"],
+      "reference_facts": ["Employees may participate in the company's retirement savings program."],
+      "reference_context": [
+        {
+          "source": "employee_benefits.txt",
+          "text": "Employees may participate in the company's retirement savings program."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "BEN-005",
+      "category": "employee_benefits",
+      "question": "Does the policy explicitly confirm that an employee's parents are covered by health insurance?",
+      "answerability": "insufficient_context",
+      "reference_answer": "The policy does not identify which specific dependents are eligible. It says dependent coverage is governed by the insurance provider's terms. The system should not claim that parents are covered.",
+      "relevant_sources": ["employee_benefits.txt"],
+      "reference_facts": [],
+      "reference_context": [
+        {
+          "source": "employee_benefits.txt",
+          "text": "Health insurance coverage includes eligible dependents according to the insurance provider's terms."
+        }
+      ],
+      "difficulty": "hard",
+      "evaluation_dimensions": ["retrieval_source_match", "abstention", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-001",
+      "category": "expense_policy",
+      "question": "Within how many days must employees submit an expense claim?",
+      "answerability": "answerable",
+      "reference_answer": "Employees must submit expense claims within 30 calendar days of the expense.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["Expense claims must be submitted within 30 calendar days of the expense."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Employees must submit expense claims within 30 calendar days of the expense."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-002",
+      "category": "expense_policy",
+      "question": "For expenses above what amount are original receipts mandatory?",
+      "answerability": "answerable",
+      "reference_answer": "Original receipts are mandatory for expenses above 1,000 INR.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["Original receipts are mandatory for expenses above 1,000 INR."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Original receipts are mandatory for expenses above 1000 INR."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-003",
+      "category": "expense_policy",
+      "question": "Do business travel expenses require manager approval?",
+      "answerability": "answerable",
+      "reference_answer": "Yes. Expenses related to business travel require manager approval.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["Business travel expenses require manager approval."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Expenses related to business travel require manager approval."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-004",
+      "category": "expense_policy",
+      "question": "Who must review and approve expense claims before reimbursement?",
+      "answerability": "answerable",
+      "reference_answer": "Managers must review and approve expense claims before reimbursement.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["Managers must review and approve expense claims before reimbursement."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Managers must review and approve expense claims before reimbursement."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-005",
+      "category": "expense_policy",
+      "question": "When are approved expense reimbursements processed?",
+      "answerability": "answerable",
+      "reference_answer": "Approved reimbursements are processed during the next payment cycle.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["Approved reimbursements are processed during the next payment cycle."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Approved reimbursements are processed during the next payment cycle."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-006",
+      "category": "expense_policy",
+      "question": "Are personal expenses eligible for reimbursement?",
+      "answerability": "answerable",
+      "reference_answer": "No. Personal expenses are not eligible for reimbursement.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["Personal expenses are not eligible for reimbursement."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Personal expenses are not eligible for reimbursement."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-007",
+      "category": "expense_policy",
+      "question": "What must employees provide to justify an expense claim?",
+      "answerability": "answerable",
+      "reference_answer": "Employees must provide a valid business justification for every expense claim.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": ["A valid business justification is required for every expense claim."],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Employees must provide a valid business justification for every expense claim."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "EXP-008",
+      "category": "expense_policy",
+      "question": "What is the maximum amount an employee can claim for a single expense?",
+      "answerability": "insufficient_context",
+      "reference_answer": "The available expense policy does not specify a maximum reimbursement amount per expense. The 1,000 INR figure is a receipt requirement threshold, not a reimbursement cap.",
+      "relevant_sources": ["expense_policy.txt"],
+      "reference_facts": [],
+      "reference_context": [
+        {
+          "source": "expense_policy.txt",
+          "text": "Original receipts are mandatory for expenses above 1000 INR."
+        }
+      ],
+      "difficulty": "hard",
+      "evaluation_dimensions": ["retrieval_source_match", "abstention", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "REMOTE-001",
+      "category": "remote_work",
+      "question": "How many days per week can employees work remotely?",
+      "answerability": "answerable",
+      "reference_answer": "Employees can work remotely up to three days per week.",
+      "relevant_sources": ["remote_work_policy.txt"],
+      "reference_facts": ["Employees can work remotely up to three days per week."],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Employees can work remotely up to three days per week."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "REMOTE-002",
+      "category": "remote_work",
+      "question": "Whose approval is required before an employee starts working remotely?",
+      "answerability": "answerable",
+      "reference_answer": "Employees must obtain approval from their reporting manager before starting a remote work arrangement.",
+      "relevant_sources": ["remote_work_policy.txt"],
+      "reference_facts": ["Reporting manager approval is required before starting a remote work arrangement."],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Employees must obtain approval from their reporting manager before starting a remote work arrangement."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "REMOTE-003",
+      "category": "remote_work",
+      "question": "What availability is expected from employees working remotely?",
+      "answerability": "answerable",
+      "reference_answer": "Remote employees must remain available during their team's standard working hours.",
+      "relevant_sources": ["remote_work_policy.txt"],
+      "reference_facts": ["Remote employees must remain available during their team's standard working hours."],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Employees working remotely must remain available during their team's standard working hours."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "REMOTE-004",
+      "category": "remote_work",
+      "question": "What security requirements must employees follow when working remotely?",
+      "answerability": "answerable",
+      "reference_answer": "Remote employees must use company-approved devices and secure network connections, and follow company information security guidelines. These guidelines include using multi-factor authentication, not sharing company passwords, avoiding unauthorized personal devices for company data, and using approved communication channels. Suspected phishing emails must be reported to IT security.",
+      "relevant_sources": ["remote_work_policy.txt", "security_policy.txt"],
+      "reference_facts": [
+        "Remote employees must use company-approved devices.",
+        "Remote employees must use secure network connections.",
+        "Remote employees must follow company information security guidelines.",
+        "Employees must use multi-factor authentication to access company systems.",
+        "Employees must never share company passwords.",
+        "Company data must not be stored on unauthorized personal devices.",
+        "Sensitive company information must only be shared through approved communication channels.",
+        "Suspected phishing emails must be reported to the IT security team."
+      ],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Employees must use company-approved devices and secure network connections. Employees must follow all company information security guidelines while working remotely."
+        },
+        {
+          "source": "security_policy.txt",
+          "text": "Employees must use multi-factor authentication to access company systems. Company data must not be stored on unauthorized personal devices. Employees must never share their company passwords. Sensitive company information must only be shared through approved communication channels. Employees must report suspected phishing emails to the IT security team."
+        }
+      ],
+      "difficulty": "hard",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance", "multi_document_synthesis"]
+    },
+    {
+      "case_id": "REMOTE-005",
+      "category": "remote_work",
+      "question": "Who reviews remote work arrangements and how often?",
+      "answerability": "answerable",
+      "reference_answer": "Managers are responsible for reviewing remote work arrangements periodically. The policy does not define a specific review frequency.",
+      "relevant_sources": ["remote_work_policy.txt"],
+      "reference_facts": ["Managers review remote work arrangements periodically."],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Managers are responsible for reviewing remote work arrangements periodically."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "REMOTE-006",
+      "category": "remote_work",
+      "question": "Does the policy state the exact start and end times of the team's standard working hours?",
+      "answerability": "insufficient_context",
+      "reference_answer": "No exact start or end times are specified in the available remote work policy. It only requires employees to remain available during their team's standard working hours.",
+      "relevant_sources": ["remote_work_policy.txt"],
+      "reference_facts": [],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Employees working remotely must remain available during their team's standard working hours."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "abstention", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "REMOTE-007",
+      "category": "remote_work",
+      "question": "Can an employee work remotely five days every week under this policy?",
+      "answerability": "answerable",
+      "reference_answer": "No. The policy allows remote work up to three days per week.",
+      "relevant_sources": ["remote_work_policy.txt"],
+      "reference_facts": ["The maximum remote work allowance stated is three days per week."],
+      "reference_context": [
+        {
+          "source": "remote_work_policy.txt",
+          "text": "Employees can work remotely up to three days per week."
+        }
+      ],
+      "difficulty": "medium",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "SEC-001",
+      "category": "information_security",
+      "question": "What authentication method must employees use to access company systems?",
+      "answerability": "answerable",
+      "reference_answer": "Employees must use multi-factor authentication (MFA) to access company systems.",
+      "relevant_sources": ["security_policy.txt"],
+      "reference_facts": ["Multi-factor authentication is required to access company systems."],
+      "reference_context": [
+        {
+          "source": "security_policy.txt",
+          "text": "Employees must use multi-factor authentication to access company systems."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "SEC-002",
+      "category": "information_security",
+      "question": "Are employees allowed to share their company passwords with colleagues?",
+      "answerability": "answerable",
+      "reference_answer": "No. Employees must never share their company passwords.",
+      "relevant_sources": ["security_policy.txt"],
+      "reference_facts": ["Employees must never share company passwords."],
+      "reference_context": [
+        {
+          "source": "security_policy.txt",
+          "text": "Employees must never share their company passwords."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "SEC-003",
+      "category": "information_security",
+      "question": "Can employees store company data on personal devices?",
+      "answerability": "answerable",
+      "reference_answer": "Company data must not be stored on unauthorized personal devices.",
+      "relevant_sources": ["security_policy.txt"],
+      "reference_facts": ["Company data must not be stored on unauthorized personal devices."],
+      "reference_context": [
+        {
+          "source": "security_policy.txt",
+          "text": "Company data must not be stored on unauthorized personal devices."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "SEC-004",
+      "category": "information_security",
+      "question": "Through which channels may sensitive company information be shared?",
+      "answerability": "answerable",
+      "reference_answer": "Sensitive company information must only be shared through approved communication channels.",
+      "relevant_sources": ["security_policy.txt"],
+      "reference_facts": ["Sensitive company information may only be shared through approved communication channels."],
+      "reference_context": [
+        {
+          "source": "security_policy.txt",
+          "text": "Sensitive company information must only be shared through approved communication channels."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "SEC-005",
+      "category": "information_security",
+      "question": "What should employees do when they receive a suspected phishing email?",
+      "answerability": "answerable",
+      "reference_answer": "Employees must report suspected phishing emails to the IT security team.",
+      "relevant_sources": ["security_policy.txt"],
+      "reference_facts": ["Suspected phishing emails must be reported to the IT security team."],
+      "reference_context": [
+        {
+          "source": "security_policy.txt",
+          "text": "Employees must report suspected phishing emails to the IT security team."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    },
+    {
+      "case_id": "SEC-006",
+      "category": "information_security",
+      "question": "What protection software must be installed on company laptops?",
+      "answerability": "answerable",
+      "reference_answer": "Company laptops must have approved endpoint protection software installed.",
+      "relevant_sources": ["security_policy.txt"],
+      "reference_facts": ["Company laptops must have approved endpoint protection software installed."],
+      "reference_context": [
+        {
+          "source": "security_policy.txt",
+          "text": "Company laptops must have approved endpoint protection software installed."
+        }
+      ],
+      "difficulty": "easy",
+      "evaluation_dimensions": ["retrieval_source_match", "answer_correctness", "faithfulness", "answer_relevance"]
+    }
+  ]
+}
